@@ -45,3 +45,12 @@ UPDATE users SET role='admin' WHERE email='your-email@example.com';
 
 ## GitHub upload
 Create a new **public** repository named `smartshop-ecommerce-web-app` under the intended GitHub account. Upload the contents of this folder (not the ZIP file) and keep `README.md` at the repository root. Do not commit real passwords or customer data.
+## Screenshots
+
+### SmartShop Homepage
+
+![Homepage](home%20page.jpeg)
+
+![Homepage View 2](home%20page%202.jpeg)
+
+![Homepage View 3](home%20page%203.jpeg)
